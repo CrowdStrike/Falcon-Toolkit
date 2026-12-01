@@ -786,14 +786,14 @@ test-cov = ["pytest", "pytest-cov"]
 
 [[package]]
 name = "click-spinner"
-version = "0.1.11"
+version = "0.2.0"
 description = "Spinner for Click"
 optional = false
-python-versions = "<4,>=2.7"
+python-versions = "<4,>=3.8"
 groups = ["main"]
 files = [
-    {file = "click_spinner-0.1.11-py3-none-any.whl", hash = "sha256:49fa9146e4325f8a1df3dc9539123b7077aa984b6d35d8515663cfe04b317eb5"},
-    {file = "click_spinner-0.1.11.tar.gz", hash = "sha256:85dd7c11a394de0085bf8eeac172b622c5dca1303b3089bdcbed1793ab31a199"},
+    {file = "click_spinner-0.2.0-py3-none-any.whl", hash = "sha256:e79634a419ccedd597c85bc24b5804f851fc7e07b1c1daf13d91576d78883522"},
+    {file = "click_spinner-0.2.0.tar.gz", hash = "sha256:01371550596bc18f1e1546bb2956745eed387235235e664bc96f8cc675b7d6e8"},
 ]
 
 [[package]]
@@ -2523,4 +2523,4 @@ type = ["pytest-mypy (>=1.0.1) ; platform_python_implementation != \"PyPy\""]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.11,<3.15"
-content-hash = "fa1e52ff64500688b9b3bc746b299a70354a7879f701ba6953c4d55e02ee5ef8"
+content-hash = "deb0041ce919dd0a760f0736dcebd0bd0e80f78c9808d65fb0c4af6dc0ff0505"
