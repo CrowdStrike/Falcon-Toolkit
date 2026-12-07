@@ -798,14 +798,14 @@ files = [
 
 [[package]]
 name = "cmd2"
-version = "4.3.1"
+version = "4.4.5"
 description = "cmd2 - quickly build feature-rich and user-friendly interactive command line applications in Python"
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "cmd2-4.3.1-py3-none-any.whl", hash = "sha256:cb432f9e0cae011422c2b96a6b9ce87686dad3777d50a30d3ac3d9afb84b53a2"},
-    {file = "cmd2-4.3.1.tar.gz", hash = "sha256:708592210dc382510ee090ad7928147060bad1b460cbefb1105f8d1251376ed8"},
+    {file = "cmd2-4.4.5-py3-none-any.whl", hash = "sha256:7ddc7ace044fea13344ac7186795d2add9f753c4128dd49073ce31dcbf8f80e4"},
+    {file = "cmd2-4.4.5.tar.gz", hash = "sha256:b521aaf09b3c46c7eabfb4208369aa27f5d8c8cf819b0b830427b78f53ac7d0e"},
 ]
 
 [package.dependencies]
