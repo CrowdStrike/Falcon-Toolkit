@@ -138,7 +138,7 @@ def cli_containment(
         )
         sys.exit(1)
 
-    ctx.obj["device_ids"] = device_ids
+    ctx.obj["device_ids"] = list(device_ids) if device_ids is not None else None
     logging.debug(device_ids)
 
 
