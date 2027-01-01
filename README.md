@@ -421,6 +421,7 @@ The `falcon users` command has multiple sub-commands that let you view and manip
 ### CSV Formatting for `import_users`
 
 The CSV must contain the header first_name,last_name,email_address, and optionally may contain the roles field.
+Leave the roles field blank to import a user without assigning roles.
 
 first_name,last_name,email_address,roles
 alice,example,alice.example@example.com
