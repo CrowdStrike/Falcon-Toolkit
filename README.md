@@ -175,6 +175,8 @@ A key part of this tool (as we'll see later) is filter support. To see what filt
 
 Before jumping into an RTR shell, you may wish to see which hosts you would connect to if you used the `shell` command (covered below). To do so, use the `falcon host_search` command.
 
+To export results, use `--export` with a `.csv` path in an existing directory. An invalid destination returns a nonzero exit status.
+
 As with the `shell` command, you must specify a profile (the name of a configuration you created using the `new` command above) if you have created more than one, and you can then optionally provide as many filters as you want using succesive `-f` switches. Some examples:
 
 List all online Windows hosts that are not within the `London` site, within the one Falcon instance configured earlier.
