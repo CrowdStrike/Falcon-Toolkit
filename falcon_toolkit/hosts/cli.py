@@ -54,32 +54,17 @@ def cli_host_search(
     ctx: click.Context, filter_kv_strings: List[str], online_state: str = None, export: str = None
 ):
     """Implement the host_search CLI command."""
-    instance = get_instance(ctx)
-    client = instance.auth_backend.authenticate(ctx)
-    filters = parse_cli_filters(filter_kv_strings, client)
-
-    # Handle validation of the CSV export path here, before the search executes in host_search_cmd.
-    # We only care here if the export parameter is not None; if it is None, we'll print the output
-    # to screen.
     if export is not None:
         if not export.endswith(".csv"):
-            click.echo(
-                click.style(
-                    f"{export} does not end in .csv. Please specify a filename ending in .csv.",
-                    fg="red",
-                )
-            )
-            return
+            raise click.BadParameter("Specify a filename ending in .csv.", param_hint="--export")
 
         export_dirname = os.path.dirname(os.path.abspath(export))
         if not os.path.isdir(export_dirname):
-            click.echo(
-                click.style(
-                    f"The directory {export_dirname} it not a valid directory. "
-                    "Please create this directory before exporting host data to it.",
-                    fg="red",
-                )
+            raise click.BadParameter(
+                f"Create the export directory first: {export_dirname}", param_hint="--export"
             )
-            return
 
+    instance = get_instance(ctx)
+    client = instance.auth_backend.authenticate(ctx)
+    filters = parse_cli_filters(filter_kv_strings, client)
     host_search_cmd(client, filters, online_state, export)
