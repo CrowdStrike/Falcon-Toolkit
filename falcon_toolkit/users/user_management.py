@@ -130,8 +130,8 @@ def add_csv_users(client: Client, csv_name: str):  # pylint: disable=R0914
             except KeyError:
                 print(click.style("The API response did not include a new user UUID", fg="red"))
 
-            if "roles" in row and row["roles"] is not None:
-                roles_str = row["roles"]
+            roles_str = row.get("roles")
+            if roles_str and roles_str.strip():
                 click.echo(f"Adding roles to user {email_address}: {roles_str}")
 
                 if not uuid:
